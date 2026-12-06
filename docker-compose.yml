@@ -1,0 +1,8 @@
+services:
+  app:
+    image: statping/statping:v0.90.74
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/app
+    restart: unless-stopped
